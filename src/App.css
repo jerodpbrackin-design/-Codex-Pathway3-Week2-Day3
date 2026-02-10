@@ -1,0 +1,99 @@
+:root {
+  --black: #000000;
+  --gold: #d4af37;
+  --light: #f5f5f5;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, var(--black) 0%, #1a1a1a 100%);
+  min-height: 100vh;
+  color: var(--light);
+  font-family: sans-serif;
+}
+
+.form-container {
+  max-width: 450px;
+  margin: 50px auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--gold);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.form-row label {
+  width: 100px;
+  color: var(--gold);
+  font-weight: bold;
+}
+
+.form-row input,
+.form-row textarea {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #444;
+  border-radius: 5px;
+  background: #222;
+  color: white;
+  outline: none;
+}
+
+.form-row input:focus {
+  border-color: var(--gold);
+}
+
+button.send-btn {
+  margin-top: 8px;
+  width: 40%;
+  padding: 12px;
+  background: var(--gold);
+  color: black;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+button.send-btn:hover {
+  background: #f1c40f;
+}
+
+.send-btn-area {
+  display: flex;
+  justify-content: center;
+}
+
+nav {
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.5);
+  border-bottom: 1px solid var(--gold);
+}
+
+nav a {
+  color: var(--gold) !important;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: white !important;
+  text-shadow: 0 0 10px var(--gold);
+}
+
+.home {
+  text-align: center;
+}
